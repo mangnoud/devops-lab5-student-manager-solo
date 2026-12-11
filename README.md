@@ -35,4 +35,4 @@ Các nhánh feature được giữ lại để kiểm tra bài.
   `git clone repository.bundle student-manager`.
 
 Bài cá nhân mô phỏng hai vai trò, chưa đáp ứng yêu cầu review chéo của bài nhóm.
-Chưa có bộ 8 ảnh chụp theo đề; không coi đầu ra văn bản là screenshot.
+Đã thêm [8 ảnh minh chứng](screenshots/README.md): hai trang PR GitHub và sáu ảnh hiển thị kết quả lệnh thật. Không có ảnh review chéo. Ảnh conflict là trang minh chứng tái hiện, không phải giao diện VS Code.
