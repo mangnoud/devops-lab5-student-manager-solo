@@ -2,7 +2,7 @@
 
 Có 8 ảnh: 7 mục minh chứng và 1 ảnh kiểm thử bổ sung. Không có 05-code-review.png vì không có review chéo.
 
-Ảnh 03/04 chụp trực tiếp trang GitHub. Các ảnh khác chụp trang trình bày đầu ra lệnh thật bằng Edge headless, không phải terminal/VS Code. Ảnh 06/07 tái hiện conflict từ hai nhánh README trong clone riêng.
+Ảnh 03/04 chụp trực tiếp trang GitHub. Các ảnh khác chỉ hiển thị lệnh và đầu ra thật trên nền đen, không có tiêu đề hay thông tin trang trí. Ảnh được chụp bằng Edge headless từ nội dung đã lưu, không phải cửa sổ terminal/VS Code. Ảnh 06/07 tái hiện conflict từ hai nhánh README trong clone riêng.
 
 ## Lịch sử Git
 
