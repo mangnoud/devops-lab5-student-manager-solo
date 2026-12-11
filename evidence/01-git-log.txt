@@ -1,0 +1,27 @@
+*   f3567ac merge: release individual Student Manager 1.0.0
+|\  
+| * fd54c97 test: add nine checks and document individual lab honestly
+| *   7e07c79 merge: resolve actual README conflict between simulated roles
+| |\  
+| | * 3b72104 docs: update README as simulated Dev A
+| * |   3f1e7c3 merge: simulated Dev B README
+| |\ \  
+| | |/  
+| |/|   
+| | * ac9dab9 docs: update README as simulated Dev B
+| |/  
+| *   90aca35 merge: Search student (solo Dev B simulation); no peer review
+| |\  
+| | *   f143bef merge: combine add and search features
+| | |\  
+| | |/  
+| |/|   
+| * | c5be0df merge: feat: Add student (solo Dev A simulation); no peer review
+|/| | 
+| * | b7f6d2f feat: implement add-student (individual role simulation)
+|/ /  
+| * 03d377c feat: implement search-student (individual role simulation)
+|/  
+* 03768e7 feat: add main application
+* 602e55c feat: add Student model
+* 8959a6d docs: initialize individual Lab 5 project
